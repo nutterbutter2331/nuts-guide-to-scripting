@@ -61,4 +61,3 @@ print("Health after:", health)
 ```
 
 Remove temporary, noisy debug messages when you no longer need them. Keep useful messages specific so you can tell what they refer to.
-

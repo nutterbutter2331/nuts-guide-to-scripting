@@ -145,6 +145,16 @@ local part = workspace.Part
 part.CFrame = CFrame.new(0, 5, 0)
 ```
 
+### 3D Datatypes
+
+The 3D datatypes, `Vector3` and `CFrame` _cannot_ be mistaken with eachother.
+
+```luau
+local myCFrame = CFrame.new(0,5,0)
+local myVector = Vector3.new(0,-5,0)
+myCFrame += myVector --This will cause an error.
+```
+
 ### `Color3` and `BrickColor`
 
 `Color3` represents a color using red, green, and blue components. `BrickColor` is a named color type used by some Roblox properties.
