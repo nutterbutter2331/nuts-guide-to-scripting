@@ -191,3 +191,5 @@ print(typeof(workspace)) -- Instance
 ```
 
 Understanding a value's type helps you choose the right operations and avoid mixing up values, such as adding text to a number.
+
+[Next page: Variables](variable.md)
